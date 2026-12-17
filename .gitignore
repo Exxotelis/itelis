@@ -10,3 +10,6 @@ venv/
 *.log
 logs/
 *.gz
+
+# Login-only lesson pages (teacher notes, quiz answers): never publish
+backend/private_pages/
